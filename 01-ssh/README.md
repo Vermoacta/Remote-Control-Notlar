@@ -1,4 +1,5 @@
 # 01) SSH ile Uzaktan Terminal Bağlantısı
+> **English summary:** Set up an SSH server on Kali Linux and connect from a phone using Termux, with key-based login and password authentication disabled.
 
 SSH, bir cihaza ağ üzerinden güvenli terminal bağlantısı kurmayı sağlar.
 Bu bölümde **PC (Kali) sunucu**, **telefon (Termux) istemci** olarak kullanılır.
