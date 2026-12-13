@@ -12,4 +12,5 @@ Cihazları uzaktan kontrol etmenin yolları ve adım adım notlar.
 
 ## Lisans
 
-Bu notlar [CC BY-SA 4.0](LICENSE) lisansı altındadır. Kaynak göstererek paylaşabilir ve uyarlayabilirsin, uyarlamaları aynı lisansla paylaşman gerekir.
+© 2026 Vermoacta. Bu notlar [CC BY-NC-SA 4.0](LICENSE) lisansı altındadır.
+Kaynak göstererek paylaşabilir ve uyarlayabilirsin. **Ticari amaçla kullanılamaz.** Uyarlamaları aynı lisansla paylaşman gerekir.
