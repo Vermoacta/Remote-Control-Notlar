@@ -1,4 +1,5 @@
 # 02) Tailscale ile Farklı Ağlardan Uzaktan Erişim
+> **English summary:** Use Tailscale (built on WireGuard) to reach your Kali PC from a phone over different networks without opening any router ports, then lock SSH down to the Tailscale interface only with `ufw`.
 
 [01-ssh](../01-ssh/README.md) bölümünde aynı ağdaki cihazlara SSH ile bağlandık.
 Bu bölümde amaç: **PC (Kali) ve telefon farklı ağlardayken bile** (mobil veri,
