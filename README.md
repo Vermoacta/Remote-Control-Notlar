@@ -1,4 +1,5 @@
 # Remote-Control-Notlar
+> **English summary:** Step-by-step guides (written in Turkish) for securely controlling a Linux PC from a phone: SSH with key-based authentication, and Tailscale for access across different networks, including firewall hardening. Tested in real-world scenarios.
 
 Cihazları uzaktan kontrol etmenin yolları ve adım adım notlar.
 
