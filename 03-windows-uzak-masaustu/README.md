@@ -96,7 +96,6 @@ GitHub'dan APK kurduysan (ör. `rustdesk-<sürüm>-aarch64-signed.apk`):
 - Packet Tracer **tüm işlevleriyle** çalıştı (topoloji kurma, CLI, ping).
 - Mobil veri **stabilken** gecikme neredeyse hissedilmiyordu. Hat kötüleşince takılma ve yavaşlama oldu, yani darboğaz RustDesk değil bağlantı kalitesi.
 - **Gayriresmî ölçüm yöntemi:** Arkada hareketli bir duvar kâğıdı çalıştırınca (yağmur animasyonu) bağlantı kalitesi bozulduğunda hemen fark ediliyor.
-- Bir oyunla da birkaç gün denedim, sorunsuz çalıştı.
 
 ## Bilinen sınırlamalar ve ipuçları
 
