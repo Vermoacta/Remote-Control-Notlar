@@ -99,7 +99,8 @@ GitHub'dan APK kurduysan (ör. `rustdesk-<sürüm>-aarch64-signed.apk`):
 
 ## Bilinen sınırlamalar ve ipuçları
 
-- Uzak oturum için **düz duvar kâğıdı** kullanmak veri tüketimini ve takılmayı azaltır.
+- Uzak oturum için **düz duvar kâğıdı** kullanmak veri tüketimini ve takılmayı azaltır
+## Kısıtlı ağlarda kullanımTailscale'in engellendiği ağlar için: [WARP + Tailscale + RustDesk](kisitli-aglar.md)
 - RustDesk oyun için tasarlanmış bir araç değil. Hızlı aksiyon oyunlarında gecikme beklenir.
 - Dual boot'ta Linux açıksa Windows tarafına erişim olmaz.
 - Windows **Pro** sürümünde yerleşik RDP de kullanılabilir (bu rehberde **denenmedi**).
